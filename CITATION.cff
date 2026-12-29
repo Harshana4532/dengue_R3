@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying manuscript and identify the repository release or commit."
+title: "Mechanism-guided machine learning for an open urban dengue system: integrating vector ecology, climate, mobility, and transmission dynamics"
+type: software
+version: "R3"
+authors:
+  - family-names: Dissanayake
+    given-names: S.
+  - family-names: Rajakaruna
+    given-names: M.
+  - family-names: Sriprathapan
+    given-names: K.
+  - family-names: Rajakaruna
+    given-names: R. S.
+  - family-names: de Silva
+    given-names: W. A. P. P.
+  - family-names: Rajakaruna
+    given-names: H.
+keywords:
+  - dengue
+  - mechanistic epidemiology
+  - residual learning
+  - Colombo
+  - Sri Lanka

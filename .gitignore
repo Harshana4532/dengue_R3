@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.spyproject/
+.DS_Store
+Thumbs.db
+output_R3/
+output_R3_*/
+imputation_results/
+*.log
+!reference_results/author_R3_execution_log.txt

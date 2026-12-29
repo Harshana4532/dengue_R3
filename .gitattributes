@@ -1,0 +1,4 @@
+# Preserve exact input bytes and main script checksums across Git platforms.
+*.csv -text
+DENGUE_R3_COMPLETE_SINGLE_SCRIPT.py -text
+archive/Imputation_code_19April2026.py -text
